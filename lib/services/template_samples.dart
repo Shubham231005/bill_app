@@ -11,7 +11,6 @@ class TemplateSamples {
           tagline: 'Mfgre. of : READYMADE GARMENTS',
           address:
               'Gala No. 1/2, Patil Compound, Behind GM Studio, Sakinaka, Andheri (East), Mumbai - 72.',
-          gstin: '27ANCPP1311L1Z4',
           phone: '9082006584 / 8850183202',
           email: 'sumanparande21@gmail.com',
         ),
@@ -59,7 +58,6 @@ class TemplateSamples {
             'A/c No.': '',
             'IFSC Code': '',
             'Branch': '',
-            'GSTIN NO.': '27ANCPP1311L1Z4',
           },
         ),
         style: TemplateStyle(
